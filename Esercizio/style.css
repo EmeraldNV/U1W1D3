@@ -1,0 +1,110 @@
+#logo {
+  text-align: center;
+}
+
+#descrizione {
+  text-align: center;
+  border-style: solid none none none;
+  background-color: #fdfbf1;
+  border-top-color: #f3de65;
+  margin: 0;
+  height: 6rem;
+  margin-block-start: 2rem;
+}
+
+#descrizione p,
+#contenuto p {
+  color: #396d6a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.7rem;
+}
+main {
+  width: 80%;
+  margin: auto;
+}
+#contenuto {
+  max-width: 100%;
+  margin: auto;
+  margin-block-start: 20vh;
+}
+
+#contenuto h1 {
+  text-align: center;
+  font-size: 5rem;
+  color: #333333;
+}
+
+#contenuto p {
+  font-size: 2rem;
+  color: #333333;
+}
+
+#immagine {
+  text-align: center;
+}
+figure {
+  margin: 0;
+}
+#immagine img {
+  width: 100%;
+  border-style: none;
+  border-radius: 20px;
+  box-shadow: 0 10px 10px rgb(110, 108, 108);
+}
+
+figcaption {
+  margin-block-start: 2em;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(126, 125, 125);
+  font-size: 2em;
+  padding-bottom: 5rem;
+}
+
+#feature {
+  margin-block-start: 2rem;
+  border-style: none none none solid;
+  border-left-color: #f3de65;
+  margin: auto;
+}
+
+#feature h3,
+a {
+  margin-inline-start: 20px;
+}
+
+#feature h3 {
+  color: #a53a10;
+  font-size: 2em;
+  margin-block: 0;
+}
+
+#feature a {
+  margin-block-start: 0;
+  font-size: 2em;
+  color: #396d6a;
+}
+
+#ingredients,
+#method {
+  border-style: none none solid none;
+  border-width: 1px;
+  border-bottom-color: aqua;
+  margin: auto;
+  height: 10vh;
+  font-size: 3em;
+}
+
+
+
+#lista,
+#text,
+#readmore {
+  font-size: 2em;
+}
+
+li {
+    margin-top: 0.7em;
+}
+#readmore a {
+  color: #396d6a;
+}
